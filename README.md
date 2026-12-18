@@ -105,3 +105,10 @@ En esta versión (`v1.0-2027`) se reflejan varias correcciones de interfaz y ló
 <img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001419" src="https://github.com/user-attachments/assets/1addce91-f2a4-424d-9176-4b70af00c637" />
 <img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001435" src="https://github.com/user-attachments/assets/e5a5d354-9427-4a0d-b4e8-3772cb90ce47" />
 <img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001454" src="https://github.com/user-attachments/assets/7284a362-399a-4497-96f4-2a8f1c0b5aab" />
+
+# Interfaz de Escritorio
+Modo Escritorio
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001657" src="https://github.com/user-attachments/assets/b1c13032-230d-44ad-8fc4-5ddfb196e0c8" />
+
+Modo Gamer
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 002751" src="https://github.com/user-attachments/assets/0f69fd22-1f1d-484f-8fe9-a9e166e84c01" />
