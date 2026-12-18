@@ -1,4 +1,5 @@
 <img width="376" height="190" alt="Concept12" src="https://github.com/user-attachments/assets/d7cbd024-814b-481b-bb42-e87e102f9e8d" />
+
 # Concept12
 
 Prototipo web interactivo de **Windows 12 Concept (`v1.0-2027` / Build `28000.1000`)** desarrollado con asistencia de IA en un único archivo HTML (`windows_12_concept_dev5.html`)[cite: 1]. Simula la experiencia completa de un sistema operativo moderno con estética **Fluent Design / Glassmorphism** directamente en el navegador[cite: 1].
