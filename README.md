@@ -87,3 +87,21 @@ En esta versión (`dev5`) se reflejan varias correcciones de interfaz y lógica 
 1. Abre `Concept12.html` en cualquier navegador moderno (Chrome, Edge, Firefox).
 2. Durante el arranque **POST**, puedes presionar `DEL` o `F2` para entrar a la **UEFI BIOS Setup**.
 3. Completa el asistente inicial **OOBE** (donde puedes elegir tu idioma preferido) o importa un `datos.txt` previo para acceder al escritorio o al Modo Gamer.
+
+---
+
+## 👀 Vista Previa
+
+# Configuración Inicial
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001044" src="https://github.com/user-attachments/assets/ddc7c205-d9d7-4c5c-a7e8-0fdc0f35912a" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001105" src="https://github.com/user-attachments/assets/f8eea5d7-c09a-4dbd-a4d3-afe2298b9a0e" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001127" src="https://github.com/user-attachments/assets/6d9bb846-8597-4243-861f-24174805ac99" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001159" src="https://github.com/user-attachments/assets/a6a14796-a87b-41d3-9de2-da1dd447c725" />
+<img width="1920" height="1079" alt="Captura de pantalla 2026-12-18 001224" src="https://github.com/user-attachments/assets/01efb4a5-85f4-4a5c-a915-30e54ade5526" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001240" src="https://github.com/user-attachments/assets/ace692a2-e146-44a7-a8c0-cac106355bb3" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001256" src="https://github.com/user-attachments/assets/74d7d542-1db8-4176-b68f-1f76d1d30eca" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001326" src="https://github.com/user-attachments/assets/ea86b12c-933f-4bc6-afad-e3f14b105400" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001351" src="https://github.com/user-attachments/assets/35ff6b67-c9c5-41e1-8690-b458ad862c2e" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001419" src="https://github.com/user-attachments/assets/1addce91-f2a4-424d-9176-4b70af00c637" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001435" src="https://github.com/user-attachments/assets/e5a5d354-9427-4a0d-b4e8-3772cb90ce47" />
+<img width="1920" height="1080" alt="Captura de pantalla 2026-12-18 001454" src="https://github.com/user-attachments/assets/7284a362-399a-4497-96f4-2a8f1c0b5aab" />
