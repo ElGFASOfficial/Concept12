@@ -60,7 +60,7 @@ Este concepto recrea el flujo real de encendido, configuración y uso de un sist
 
 ## 🛠️ Errores corregidos y mejoras de estabilidad
 
-En esta versión (`dev5`) se reflejan varias correcciones de interfaz y lógica para evitar fallos en tiempo de ejecución:
+En esta versión (`v1.0-2027`) se reflejan varias correcciones de interfaz y lógica para evitar fallos en tiempo de ejecución:
 
 * **Conflictos de animación en Menú de Inicio**: se envolvió el menú en un contenedor flex (`#start-menu-wrapper`) para centrarlo sin que la propiedad `transform` de las animaciones rompiera su posición.
 * **Restricción de `fetch` en archivos locales (`file://`)**: se añadió respaldo automático en `localStorage` para detectar `datos.txt` si el navegador bloquea la lectura directa del archivo.
